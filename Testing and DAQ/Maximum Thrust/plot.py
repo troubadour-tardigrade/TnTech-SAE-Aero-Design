@@ -14,7 +14,7 @@ trendlineDegree = 2
 trendlineEqRounding = 5
 
 # Load in data as csv file
-folder = os.getcwd() + "\\Maximum Thrust\\plot_data_csv\\"
+folder = os.getcwd() + "\\plot_data_csv\\"
 file = "Cobra_2820_840kv_12x4CF.csv"
 df = pd.read_csv((folder+file))
     

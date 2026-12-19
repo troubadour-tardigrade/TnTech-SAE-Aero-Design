@@ -17,3 +17,7 @@ Linux user:
 >source .maxThrustGraph/bin/activate
 
 >pip install -r requirements.txt
+
+# Future improvements
+- Plot current and battery voltage to generate lbf/W plots and trendlines
+
