@@ -2,5 +2,4 @@ matplotlib
 numpy
 pandas
 scipy
-os
 math
