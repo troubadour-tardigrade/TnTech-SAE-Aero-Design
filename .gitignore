@@ -1,0 +1,6 @@
+# Python virtual environment
+.maxThrustGraph/
+
+# Python cache
+__pycache__/
+*.pyc

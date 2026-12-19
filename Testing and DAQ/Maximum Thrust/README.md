@@ -2,14 +2,20 @@ To install the necessary libraries to run the plotting script. Note that the fol
 
 Windows user:
 >cd "Testing and DAQ/Maximum Thrust"
+
 >python -m venv .maxThrustGraph
+
 >.maxThrustGraph\Scripts\activate
+
 >pip install -r requirements.txt
 
 Linux user:
 >cd "Testing and DAQ/Maximum Thrust"
+
 >python -m venv .maxThrustGraph
+
 >source .maxThrustGraph/bin/activate
+
 >pip install -r requirements.txt
 
 # Future improvements
