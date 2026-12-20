@@ -9,7 +9,7 @@ from scipy import stats
 from math import floor, log10
 
 # For simulation
-import Miscellaneous.sample_data
+# import Miscellaneous.sample_data
 
 
 
@@ -31,13 +31,13 @@ class ADC:
 # -----------------------------------------
 
 # For simulation/testing
-df = sample_data.generate_signal(C=battery.voltage, noise_stdev=0.005)
+# df = sample_data.generate_signal(C=battery.voltage, noise_stdev=0.005)
 
 
 # For application
-# folder = os.getcwd() + "\\plot_data_csv\\"
-# file = "SAMPLE-DATA_csv.csv"
-# df = pd.read_csv((folder+file))
+folder = os.getcwd() + "\\plot_data_csv\\"
+file = "SAMPLE-DATA_csv.csv"
+df = pd.read_csv((folder+file))
     
 # Pull time, and voltage from loaded csv file
 t = df[['Time ms']]  
@@ -93,12 +93,12 @@ def calculateBingoTime(data_time, data_signal, stdev=ADC.stdev, moe=ADC.moe):
     
     
 
-# Sample code
-bingo = calculateBingoTime(t, v)
-# print(f"Number of samples needed to confirm end of endurance run (Bingo): {samples_needed()}")
-print(f"Threshold battery voltage to trigger end of run (Bingo): {battery.bingoVoltage} V")
-print(f"Endurance: {round(bingo, 3)} seconds")
+# # Sample code
+# bingo = calculateBingoTime(t, v)
+# # print(f"Number of samples needed to confirm end of endurance run (Bingo): {samples_needed()}")
+# print(f"Threshold battery voltage to trigger end of run (Bingo): {battery.bingoVoltage} V")
+# print(f"Endurance: {round(bingo, 3)} seconds")
 
-plt.plot(t, v)
-plt.plot(t, np.ones(np.size(v))*battery.bingoVoltage)
-plt.show()
+# plt.plot(t, v)
+# plt.plot(t, np.ones(np.size(v))*battery.bingoVoltage)
+# plt.show()
